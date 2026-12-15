@@ -11,6 +11,7 @@ I am an Assistant Professor at the Graduate School of Information Sciences, Toho
 
 ### Selected research
 
+- **[Model-Space-Programming](https://github.com/dengzhe-hou/Model-Space-Programming)**, zero-gradient repair of foundation models across weights, architecture, and abstention, with the 23-task MSP-Bench v1 ([arXiv](https://arxiv.org/abs/2612.20369) · [project site](https://dengzhe-hou.github.io/Model-Space-Programming/))
 - **[HumanDec](https://github.com/dengzhe-hou/HumanDec)**, matched evaluations of how decision models predict human visual choices before and after fine-tuning ([arXiv](https://arxiv.org/abs/2611.41675) · [project site](https://dengzhe-hou.github.io/HumanDec/))
 - **[EEGJev](https://github.com/dengzhe-hou/EEGJev)**, a System One EEG decision model and benchmark with six question types across 19 public EEG sources ([arXiv](https://arxiv.org/abs/2611.32100) · [project site](https://dengzhe-hou.github.io/EEGJev/))
 - **[RSI-Healthcare-Agents](https://github.com/dengzhe-hou/RSI-Healthcare-Agents)**, a survey of recursive self-improvement in healthcare AI agents, with an evidence map of 85 studies ([alphaXiv](https://www.alphaxiv.org/abs/2611.recursive-self-improvement-healthcare-agents) · [project site](https://dengzhe-hou.github.io/RSI-Healthcare-Agents/))
